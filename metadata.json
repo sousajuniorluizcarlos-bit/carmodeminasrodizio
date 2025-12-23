@@ -1,0 +1,5 @@
+{
+  "name": "Calendário de Tarefas",
+  "description": "Um aplicativo de calendário simples para organização e visualização de tarefas por dia e por usuário, com diferentes níveis de acesso.",
+  "requestFramePermissions": []
+}
